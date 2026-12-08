@@ -1,0 +1,20 @@
+# Exclude virtualenvs, build outputs, caches, binaries, and logs from AI context/search
+.venv/
+build/
+dist/
+__pycache__/
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+*.pyc
+*.pyo
+*.spec
+*.log
+app.log
+config.json
+.env
+*.exe
+*.png
+*.jpg
+*.jpeg
+*.zip

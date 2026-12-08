@@ -1,0 +1,56 @@
+# ============================================================================
+# EsliBot — Public Repository .gitignore
+# ============================================================================
+
+# Secrets, tokens & runtime configuration (NEVER commit!)
+config.json
+*.local.json
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+*.p12
+secrets.*
+
+# Logs & rotating backups
+app.log
+app.log.*
+*.log
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# PyInstaller & Inno Setup build outputs / binaries
+build/
+dist/
+*.spec
+installer/output/
+*.exe
+*.msi
+
+# Runtime temporary media captures
+screenshot*.png
+screen_record*.mp4
+screen_record*.gif
+
+# Python & linter/test caches
+__pycache__/
+*.py[cod]
+*$py.class
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# OS & IDE noise
+Thumbs.db
+Desktop.ini
+.DS_Store
+.idea/
+*.tmp
+*.bak

@@ -1,0 +1,41 @@
+{
+  "bot_token": "YOUR_TELEGRAM_BOT_TOKEN_HERE",
+  "authorized_chat_id": 0,
+  "cpu_threshold": 85.0,
+  "ram_threshold": 85.0,
+  "watched_folders": [
+    "C:\\Users\\Public\\Downloads"
+  ],
+  "watched_processes": [
+    "notepad.exe"
+  ],
+  "monitor_interval_seconds": 5.0,
+  "alert_cooldown_seconds": 300.0,
+  "enable_remote_terminal": true,
+  "terminal_timeout_seconds": 30,
+  "log_level": "INFO",
+  "ai": {
+    "enabled": true,
+    "mode": "easy",
+    "chat_mode": false,
+    "allow_tools": true,
+    "enrich_alerts": false,
+    "allowed_dirs": [],
+    "local_base_url": "http://127.0.0.1:1234/v1",
+    "local_health_url": "http://127.0.0.1:1234/health",
+    "local_api_key": "local-agent",
+    "local_model": "local-model",
+    "local_auto_start": true,
+    "local_project_dir": "%USERPROFILE%\\Desktop\\LOCALAI",
+    "cloud_provider": "gemini",
+    "cloud_base_url": "",
+    "cloud_model": "gemini-2.5-flash",
+    "cloud_api_key": ""
+  },
+  "mobile_channel": {
+    "enabled": false,
+    "host": "127.0.0.1",
+    "port": 8765,
+    "api_secret": ""
+  }
+}
